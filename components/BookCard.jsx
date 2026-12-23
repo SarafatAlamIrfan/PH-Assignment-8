@@ -6,7 +6,7 @@ const BookCard = ({ book, buttonText = "Details" }) => {
   return (
     <div className="bg-white rounded-2xl border border-mango/20 p-4 flex flex-col gap-4 shadow-sm hover:shadow-lg hover:-translate-y-1 transition duration-300">
       <div className="bg-cream rounded-xl p-4 flex justify-center">
-        <img src={image_url} alt={title} className="h-56 w-auto object-cover rounded-md shadow-md" />
+        <img src={image_url} alt={title} className="h-56 w-40 object-cover rounded-md shadow-md bg-mango/10" />
       </div>
 
       <div className="flex-1 flex flex-col gap-1">
