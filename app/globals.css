@@ -18,3 +18,18 @@ body {
   background-color: #FFFDF8;
   color: #1E2A3A;
 }
+
+/* scrolling text */
+.marquee-track {
+  display: inline-block;
+  animation: marquee 25s linear infinite;
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
