@@ -1,11 +1,23 @@
 "use client";
 
 import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
+import toast from "react-hot-toast";
 import { PiBooksDuotone } from "react-icons/pi";
+import { signOut, useSession } from "@/lib/auth-client";
 
 const Navbar = () => {
   const pathname = usePathname();
+  const router = useRouter();
+  const { data: session, isPending } = useSession();
+  const user = session?.user;
+
+  const handleLogout = async () => {
+    await signOut();
+    toast.success("Logged out");
+    router.push("/");
+    router.refresh();
+  };
 
   const navLinks = [
     { name: "Home", path: "/" },
@@ -56,11 +68,31 @@ const Navbar = () => {
           <ul className="menu menu-horizontal gap-2 text-base">{links}</ul>
         </div>
 
-        {/* right: login */}
-        <div className="navbar-end">
-          <Link href="/login" className="btn bg-ink hover:bg-ink/90 text-white border-none rounded-full px-6">
-            Login
-          </Link>
+        {/* right: login or user name + logout */}
+        <div className="navbar-end gap-3">
+          {isPending ? (
+            <span className="loading loading-spinner text-mango-dark"></span>
+          ) : user ? (
+            <>
+              <div className="flex items-center gap-2">
+                {user.image ? (
+                  <img src={user.image} alt={user.name} className="w-9 h-9 rounded-full object-cover border-2 border-mango" />
+                ) : (
+                  <span className="w-9 h-9 rounded-full bg-mango text-ink font-bold flex items-center justify-center">
+                    {user.name?.charAt(0)}
+                  </span>
+                )}
+                <span className="hidden sm:block font-medium text-ink max-w-32 truncate">{user.name}</span>
+              </div>
+              <button onClick={handleLogout} className="btn btn-sm md:btn-md bg-ink hover:bg-ink/90 text-white border-none rounded-full px-5">
+                Logout
+              </button>
+            </>
+          ) : (
+            <Link href="/login" className="btn bg-ink hover:bg-ink/90 text-white border-none rounded-full px-6">
+              Login
+            </Link>
+          )}
         </div>
       </div>
     </nav>
