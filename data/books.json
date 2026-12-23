@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "title": "The Alchemist",
+    "author": "Paulo Coelho",
+    "description": "A young shepherd named Santiago leaves Spain to follow a recurring dream about a treasure near the Egyptian pyramids. Along the way he meets a king, a crystal merchant and an alchemist, and learns that listening to your heart matters more than the treasure itself.",
+    "category": "Story",
+    "available_quantity": 5,
+    "image_url": "https://covers.openlibrary.org/b/isbn/9780062315007-L.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "description": "A practical guide to writing code that other people can read and change. It covers meaningful names, small functions, comments, error handling and unit tests, with many real before-and-after examples.",
+    "category": "Tech",
+    "available_quantity": 3,
+    "image_url": "https://covers.openlibrary.org/b/isbn/9780132350884-L.jpg"
+  },
+  {
+    "id": 3,
+    "title": "A Brief History of Time",
+    "author": "Stephen Hawking",
+    "description": "Stephen Hawking explains big questions about the universe in simple language: how it began, what black holes are, why time moves forward and whether the universe will ever end.",
+    "category": "Science",
+    "available_quantity": 4,
+    "image_url": "https://covers.openlibrary.org/b/isbn/9780553380163-L.jpg"
+  },
+  {
+    "id": 4,
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "description": "Through the eyes of young Scout Finch, this classic novel follows her father Atticus as he defends a Black man falsely accused of a crime in a small Alabama town during the 1930s.",
+    "category": "Story",
+    "available_quantity": 6,
+    "image_url": "https://covers.openlibrary.org/b/isbn/9780060935467-L.jpg"
+  },
+  {
+    "id": 5,
+    "title": "The Pragmatic Programmer",
+    "author": "David Thomas & Andrew Hunt",
+    "description": "Timeless advice for becoming a better software developer, from taking responsibility for your work to automating boring tasks, writing flexible code and always learning new tools.",
+    "category": "Tech",
+    "available_quantity": 2,
+    "image_url": "https://covers.openlibrary.org/b/isbn/9780135957059-L.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Sapiens",
+    "author": "Yuval Noah Harari",
+    "description": "A short history of humankind, from the first humans in Africa to the farming revolution, the rise of money and empires, and the scientific age that shapes our lives today.",
+    "category": "Science",
+    "available_quantity": 7,
+    "image_url": "https://covers.openlibrary.org/b/isbn/9780062316097-L.jpg"
+  },
+  {
+    "id": 7,
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "description": "Narrator Nick Carraway tells the story of his mysterious neighbor Jay Gatsby and his lavish parties on Long Island, all driven by Gatsby's dream of winning back Daisy Buchanan.",
+    "category": "Story",
+    "available_quantity": 4,
+    "image_url": "https://covers.openlibrary.org/b/isbn/9780743273565-L.jpg"
+  },
+  {
+    "id": 8,
+    "title": "Eloquent JavaScript",
+    "author": "Marijn Haverbeke",
+    "description": "A friendly introduction to programming with JavaScript. It starts with values and functions, then moves to objects, the browser, asynchronous code and Node.js, with exercises in every chapter.",
+    "category": "Tech",
+    "available_quantity": 5,
+    "image_url": "https://covers.openlibrary.org/b/isbn/9781593279509-L.jpg"
+  },
+  {
+    "id": 9,
+    "title": "Cosmos",
+    "author": "Carl Sagan",
+    "description": "Carl Sagan takes readers on a journey through space and time, explaining how stars are born, how life may have started and why exploring the universe helps us understand ourselves.",
+    "category": "Science",
+    "available_quantity": 3,
+    "image_url": "https://covers.openlibrary.org/b/isbn/9780345539434-L.jpg"
+  },
+  {
+    "id": 10,
+    "title": "The Kite Runner",
+    "author": "Khaled Hosseini",
+    "description": "Amir, a boy from Kabul, betrays his loyal friend Hassan as a child. Years later, living in America, he returns to a changed Afghanistan to find a way to be good again.",
+    "category": "Story",
+    "available_quantity": 2,
+    "image_url": "https://covers.openlibrary.org/b/isbn/9781594631931-L.jpg"
+  },
+  {
+    "id": 11,
+    "title": "Designing Data-Intensive Applications",
+    "author": "Martin Kleppmann",
+    "description": "Explains how modern apps store and process data at scale. Learn about databases, replication, partitioning, transactions and stream processing, and the trade-offs behind each choice.",
+    "category": "Tech",
+    "available_quantity": 1,
+    "image_url": "https://covers.openlibrary.org/b/isbn/9781449373320-L.jpg"
+  },
+  {
+    "id": 12,
+    "title": "The Selfish Gene",
+    "author": "Richard Dawkins",
+    "description": "Richard Dawkins shows evolution from the point of view of the gene, explaining how kindness, cooperation and family behavior in animals can all come from genes trying to survive.",
+    "category": "Science",
+    "available_quantity": 6,
+    "image_url": "https://covers.openlibrary.org/b/isbn/9780198788607-L.jpg"
+  }
+]

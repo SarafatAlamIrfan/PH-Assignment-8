@@ -1,0 +1,20 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: light --default;
+}
+
+@theme {
+  --color-ink: #1E2A3A;
+  --color-mango: #F5A524;
+  --color-mango-dark: #DB8B0B;
+  --color-cream: #FFF8EC;
+  --color-leaf: #2F6B4F;
+  --color-muted: #6B7280;
+  --font-heading: "Playfair Display", serif;
+  --font-sans: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #FFFDF8;
+  color: #1E2A3A;
+}
